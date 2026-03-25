@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Versace - Catálogo de Productos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background-color: #111;
+            color: #eee;
+        }
+
+        header {
+            background-color: #000;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid gold;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            color: gold;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            width: 90%;
+            margin: 30px auto;
+        }
+
+        .card {
+            background-color: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.2);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        thead {
+            background-color: gold;
+            color: #000;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        tbody tr {
+            border-bottom: 1px solid #333;
+            transition: 0.3s;
+        }
+
+        tbody tr:hover {
+            background-color: rgba(255, 215, 0, 0.1);
+        }
+
+        .price {
+            color: #00e676;
+            font-weight: bold;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: #ff5252;
+        }
+
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            padding: 15px;
+            border-top: 1px solid #333;
+            font-size: 14px;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>VERSACE - CATÁLOGO PREMIUM</h1>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h2>Productos Disponibles</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Nombre</th>
+                    <th>Categoria</th>
+                    <th>Tamaño</th>
+                    <th>Precio Actual</th>
+                    <th>Precio Anterior</th>
+                    <th>Precio por Unidad</th>
+                    <th>Comentarios</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>Perfume Eros</td><td>Fragancias</td><td>100 ml</td><td class="price">$120</td><td class="old-price">$150</td><td>$1.20/ml</td><td>Clásico</td></tr>
+                <tr><td>2</td><td>Perfume Dylan Blue</td><td>Fragancias</td><td>200 ml</td><td class="price">$180</td><td class="old-price">$210</td><td>$0.90/ml</td><td>Edición intensa</td></tr>
+                <tr><td>3</td><td>Camisa Medusa</td><td>Ropa</td><td>M</td><td class="price">$250</td><td class="old-price">$300</td><td>N/A</td><td>Algodón premium</td></tr>
+                <tr><td>4</td><td>Chaqueta Barroca</td><td>Ropa</td><td>L</td><td class="price">$780</td><td class="old-price">$900</td><td>N/A</td><td>Diseño exclusivo</td></tr>
+                <tr><td>5</td><td>Zapatillas Chain</td><td>Calzado</td><td>42</td><td class="price">$650</td><td class="old-price">$720</td><td>N/A</td><td>Edición urbana</td></tr>
+                <tr><td>6</td><td>Bolso La Medusa</td><td>Accesorios</td><td>Único</td><td class="price">$1200</td><td class="old-price">$1400</td><td>N/A</td><td>Cuero italiano</td></tr>
+                <tr><td>7</td><td>Perfume Crystal Noir</td><td>Fragancias</td><td>90 ml</td><td class="price">$140</td><td class="old-price">$170</td><td>$1.55/ml</td><td>Femenino</td></tr>
+                <tr><td>8</td><td>Gafas Aviador</td><td>Accesorios</td><td>Único</td><td class="price">$320</td><td class="old-price">$380</td><td>N/A</td><td>Protección UV</td></tr>
+                <tr><td>9</td><td>Reloj Palazzo</td><td>Accesorios</td><td>Único</td><td class="price">$950</td><td class="old-price">$1100</td><td>N/A</td><td>Lujo clásico</td></tr>
+                <tr><td>10</td><td>Cinturón Greca</td><td>Accesorios</td><td>100 cm</td><td class="price">$280</td><td class="old-price">$320</td><td>N/A</td><td>Logo icónico</td></tr>
+                <tr><td>11</td><td>Perfume Pour Femme</td><td>Fragancias</td><td>100 ml</td><td class="price">$135</td><td class="old-price">$160</td><td>$1.35/ml</td><td>Elegante</td></tr>
+                <tr><td>12</td><td>Sudadera Medusa</td><td>Ropa</td><td>XL</td><td class="price">$400</td><td class="old-price">$450</td><td>N/A</td><td>Casual premium</td></tr>
+                <tr><td>13</td><td>Zapatos Formales</td><td>Calzado</td><td>41</td><td class="price">$700</td><td class="old-price">$800</td><td>N/A</td><td>Cuero negro</td></tr>
+                <tr><td>14</td><td>Mochila Versace</td><td>Accesorios</td><td>Único</td><td class="price">$980</td><td class="old-price">$1100</td><td>N/A</td><td>Viaje</td></tr>
+                <tr><td>15</td><td>Perfume Oud Noir</td><td>Fragancias</td><td>100 ml</td><td class="price">$200</td><td class="old-price">$240</td><td>$2/ml</td><td>Intenso</td></tr>
+            </tbody>
+        </table>
+
+    </div>
+</div>
+
+<footer>
+    © 2026 Versace Demo - Todos los derechos reservados
+</footer>
+
+</body>
+</html>
